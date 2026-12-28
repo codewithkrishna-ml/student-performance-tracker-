@@ -1,15 +1,7 @@
 # Student Performance & Attendance Tracker 📊
 
 An automated evaluation and tracking system built in Python using core **Object-Oriented Programming (OOP)** principles. This application monitors academic grades, calculates student performance metrics, and cross-checks attendance logs using strict conditional criteria.
-
 ---
-
-## 🌟 About the Developer
-
-*   **Age/Class:** 16 Years Old (Class 10th) 🎯
-*   **Future Goal:** B.Tech in Artificial Intelligence and Machine Learning (AI-ML).
-*   **Milestone:** Successfully completed the **100 Days of Code** challenge!
-*   **Current Focus:** Learning Data Structures & Algorithms (DSA) and data science libraries like **NumPy** and **Pandas**.
 
 ---
 
